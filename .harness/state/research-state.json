@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "last_weekly_scout": "2026-09-01",
-  "last_monthly_synthesis": "2026-08-31",
+  "last_monthly_synthesis": "2026-11-30",
   "last_quarterly_review": "2026-08-31",
   "active_review": "R001",
   "current_queue_item": 1,
@@ -9,7 +9,7 @@
     "target": 3,
     "actual_scheduled_runs_observed": 0,
     "supervised_shadow_cycles": 2,
-    "note": "The 2026-08-31 proving cycle and 2026-09-01 controlled-outcomes pass exercised scheduled research controls under supervision. Neither is counted as an actual scheduler execution."
+    "note": "The 2026-08-31 proving cycle and 2026-09-01 controlled-outcomes pass were supervised shadows. Canonical main still records zero actual weekly scheduler observations; draft PRs 12 and 13 propose observations 1 and 2, while monthly automation memory records a prior October synthesis run. This synthesis does not silently reconcile or increment the weekly counter."
   },
   "runs": [
     {
@@ -67,6 +67,14 @@
       "sources_added": ["S023", "S024", "S025"],
       "briefing": "briefings/weekly/2026-09-01-assisted-independent-outcomes.md",
       "note": "Human-directed supervised shadow pass admitted one null/inconclusive one-week contrast, one fragile positive access-timing study and one authentic clinical null; held two abstract-only candidates."
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "scheduled-monthly-synthesis",
+      "question": "portfolio",
+      "sources_added": [],
+      "briefing": "briefings/monthly/2026-11-monthly-synthesis.md",
+      "note": "Synthesized the 2026-11-01 through 2026-11-30 Brisbane calendar month and reconciled the canonical gap since 2026-08-31. Added no sources and made no claim, belief, principle, confidence or maturity change because all November evidence remains on unreviewed draft pull requests; retained a human publication gate over PRs 1-13."
     }
   ]
 }
