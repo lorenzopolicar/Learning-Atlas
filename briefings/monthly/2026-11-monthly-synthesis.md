@@ -141,6 +141,6 @@ Human decisions requested:
 - Retrieval evaluation: 6 of 6 contracts passed.
 - Unit tests: 31 of 31 passed.
 - `git diff --check`: passed.
-- Draft pull request: to be added after publication. Do not merge or self-approve maturity transitions.
+- Draft pull request: [#14](https://github.com/lorenzopolicar/Learning-Atlas/pull/14). Do not merge or self-approve maturity transitions.
 
 These checks establish repository integrity, not human review, evidence publication, Orqestra deployment or live product acceptance.
