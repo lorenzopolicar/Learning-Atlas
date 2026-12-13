@@ -99,5 +99,6 @@ This is the third verified actual scheduler observation. The two supervised prov
 - Unit tests: 31 of 31 passed.
 - Freshness: 7 model-dependent sources; 0 current-system, 2 recent-system, 5 historical-system and 0 unknown. Five overdue main-base records received only the already-inspected freshness corrections from draft PR #14.
 - `git diff --check`: passed.
+- Draft pull request: [#15](https://github.com/lorenzopolicar/Learning-Atlas/pull/15). It is intentionally unmerged.
 
 These checks establish repository consistency only; they do not constitute human publication review, source admission, Orqestra implementation or live acceptance.

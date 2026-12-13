@@ -47,7 +47,7 @@ Canonical main remains at the September foundation while fourteen draft PRs carr
 
 The first strict-validation pass correctly failed on five overdue technology-freshness records inherited from `main`; the repository test mirrored that failure. The integrating lane carried only the already-inspected freshness corrections from draft PR #14, regenerated derived files and reran the complete suite. Final results: 57 artifacts strict-valid with no errors or warnings; 6 of 6 retrieval contracts passed; 31 of 31 unit tests passed; freshness classified 7 model-dependent sources as 0 current, 2 recent, 5 historical and 0 unknown; `git diff --check` passed.
 
-Passing checks establish repository integrity only; they are not publication approval. The draft pull-request link and final CI state are added after the remote write.
+Passing checks establish repository integrity only; they are not publication approval. Draft PR [#15](https://github.com/lorenzopolicar/Learning-Atlas/pull/15) is open against `main`, labeled `documentation` and intentionally unmerged. The repository has no `codex` or `codex-automation` labels.
 
 ## Requested human decisions
 
