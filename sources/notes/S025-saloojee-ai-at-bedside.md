@@ -17,10 +17,10 @@
     "system": "OpenAI ChatGPT",
     "version": "GPT-4o",
     "study_period": "not reported in the inspected note",
-    "assessed_as_of": "2026-09-02",
+    "assessed_as_of": "2026-12-07",
     "temporal_relevance": "historical-system",
-    "review_due": "2026-12-01",
-    "recency_note": "The authentic workflow null remains informative, but newer multimodal and agentic systems may alter point-of-care integration and require direct replication."
+    "review_due": "2027-06-07",
+    "recency_note": "Freshness re-assessed in the November synthesis. The authentic GPT-4o workflow null remains informative, but newer multimodal and agentic systems may alter point-of-care integration and require direct replication."
   },
   "access": "open"
 }

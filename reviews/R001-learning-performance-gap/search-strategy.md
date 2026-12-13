@@ -1,7 +1,7 @@
 # R001 search strategy
 
-Last searched: 2026-09-01
-Coverage status: targeted current-evidence update; not yet database-complete.
+Last searched: 2026-12-14
+Coverage status: targeted current intervention-policy update; not yet database-complete.
 
 ## Concept blocks
 
@@ -84,6 +84,37 @@ Question: which post-2025 controlled studies report an AI-supported activity and
 ### Coverage boundary
 
 This was a deliberately bounded live update, not an exhaustive database search. It sampled null, adverse/inconclusive, positive-policy and authentic-performance results, admitted the three-source maximum, and preserved access failures. No meta-analysis, RoB 2 adjudication, trial-registry sweep or publication-bias assessment was completed.
+
+## 2026-12-14 targeted progressive-assistance update
+
+Question: which progressive-hint, post-error retry and attempt-before-answer policies have causal evidence in LLM tutoring, and which counterexamples bound a default policy?
+
+### Providers and exact queries
+
+- Native current web, 2026-12-14: `2025 2026 randomized trial LLM tutoring progressive hints attempt before answer delayed learning`
+- Native current web, 2026-12-14: `2025 2026 generative AI tutor Socratic hints versus direct answers randomized experiment learning outcomes`
+- Native current web, 2026-12-14: `site:arxiv.org 2026 LLM tutor hint progressive feedback randomized learning study`
+- Native current web, 2026-12-14: `2026 AI tutoring productive struggle podcast Socratic answers education`
+- Atlas `discover_sources`, OpenAlex, 2026-12-14: `progressive hints attempt before answer generative AI tutor randomized learning`, 2025–2026.
+- Atlas `discover_sources`, OpenAlex, 2026-12-14: `Socratic direct answer generative AI tutoring randomized transfer learning`, 2025–2026.
+- Atlas `explore_citations` backward and forward from Asher et al., OpenAlex `W7235007731`.
+- Exact scholarly resolution for DOI `10.2139/ssrn.5992341` and Research Square DOI `10.21203/rs.3.rs-10545020/v1`.
+- Public LinkedIn sampling used stable activities `7476623419606867970` and `7500195368580595712-Y5LN`; podcast sampling used the stable Atlantic episode page *Why Learn Something That a Machine Can Do for You?* and Teaching@Tufts S1E4. These were contextual leads only.
+
+`research_capabilities` reported OpenAlex, Crossref and Docling available; Unpaywall, Podcast Index, YouTube API and OpenAI transcription unavailable; Exa was configured as a separate MCP but not exposed in this runtime. Native web replaced Exa. Apple/RSS, publisher pages and public transcript pages replaced missing media providers. The Atlas document extractor returned no bounded output for the 52-page Asher PDF, so the verified CC-BY arXiv file was inspected with `pdftotext`; SHA-256 `acf9f19eb0cdd6e06847c13c2a2c1a6511b13f6bfdb3a74501e644ee267c709b` remains in the gitignored inbox receipt.
+
+### Screening and admission decisions
+
+- **Hold Asher, Cao and Carvalho, arXiv `2611.20061`.** The complete 52-page preprint, OSF preregistration identity and open analysis links were inspected. In 400 low-prior-knowledge adults, a post-error Gemini 3.5 Flash scaffold-and-retry bundle improved immediate practice-aligned transfer by 0.24 SD over explanation-only arms (`p=.048`) but not broader challenge performance. It doubled practice time and bundled retry, subquestions, personalization and tone. This is the strongest new positive component lead, but the pending draft-stack publication gate blocks autonomous admission.
+- **Hold Fischer, Rau and Rilke, DOI `10.2139/ssrn.5992341`.** This preregistered randomized study challenges a mandatory fixed delay: unrestricted access outperformed no AI, whereas a forced ten-minute reading period did not; the unrestricted-versus-restricted contrast was marginal (`p=.066`). It supports learner control as a live alternative, not answer-first use as a universal policy. Admission remains behind the same publication gate.
+- **Hold Wang et al., DOI `10.2139/ssrn.6077186`, awaiting source.** The public author deck and revised abstract describe a direct null for interactive no-answer tutoring, but SSRN blocked the full revised manuscript. Do not promote from the deck or abstract.
+- **Reject Lu, Zhang and Li, DOI `10.21203/rs.3.rs-10545020/v1`, as empirical participant evidence.** The complete manuscript says the dataset "represented" 70 learners and calls the workflow a simulation, then requests a future empirical trial with genuine consent, while elsewhere presenting participant-flow and ethics declarations. The unresolved internal provenance contradiction is disqualifying.
+- **Hold Ahtisham et al., arXiv `2609.38346`, as contextual mechanism evidence.** Authentic GPT-4o tutor logs associate repeated scripted questioning with lower recovery and early dropout, but the analysis is observational and cannot establish learning effects.
+- **Do not duplicate** Oreopoulos et al., LearnLM/Eedi or Deffarges et al.; they are already proposed as S042–S044 in draft PR #2.
+
+### Coverage and publication boundary
+
+No new source was admitted. Draft PR #14 proposes a human publication gate because `main` remains on the September baseline while fourteen drafts carry competing evidence, IDs and state. The gate is not canonical policy, but adding another autonomous source would worsen the diagnosed provenance and review debt. This run therefore deepens the existing S024/C011 appraisal, stages candidates locally, records one rejection and preserves the direct null as awaiting full text. The decisive experiment remains a preregistered, time-equated comparison of answer feedback, a fixed hint ladder and adaptive Socratic support with an escalation ceiling, delayed novel independent outcomes, dropout and accessibility burden.
 
 ## Required search log
 

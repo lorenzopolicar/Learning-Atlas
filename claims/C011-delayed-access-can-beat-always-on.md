@@ -2,16 +2,16 @@
 {
   "id": "C011",
   "type": "claim",
-  "title": "Delayed AI access can outperform always-on access on an immediate independent test",
-  "statement": "In one controlled but non-randomized laboratory study, a policy that delayed or withheld GenAI access produced better immediate unassisted content-test performance and metacognitive accuracy than always-on access, without outperforming a no-access condition.",
+  "title": "One bundled delayed-access policy was associated with better immediate independent performance than always-on access",
+  "statement": "In one controlled but non-randomized laboratory study, a bundled policy that delayed or withheld GenAI access was associated with better immediate unassisted content-test performance and metacognitive accuracy than always-on access, without outperforming a no-access condition.",
   "status": "provisional",
   "confidence": "low",
   "topics": ["scaffolding", "learning-vs-performance", "metacognition", "ai-tutoring"],
   "supporting_sources": ["S024"],
   "contradicting_sources": [],
-  "boundary_conditions": ["One brief text-comprehension topic and an eight-item same-session test.", "Conditions were assigned by workshop session rather than individual randomization and workshop clustering was not modelled.", "The delayed policy bundled multiple reward components and 43.2% of that condition never used AI."],
+  "boundary_conditions": ["One brief text-comprehension topic and an eight-item same-session test reduced from nine after an item error was found.", "Conditions were assigned across nine workshop sessions rather than by individual randomization and workshop clustering was not modelled.", "Four outcome-related exclusions included zero scorers; the delayed policy bundled multiple reward components and 43.2% of that condition never used AI."],
   "product_relevance": "Test access timing as an explicit intervention, beginning with a transparent attempt threshold before considering an opaque adaptive or RL policy.",
-  "last_reviewed": "2026-09-01"
+  "last_reviewed": "2026-12-14"
 }
 ---
 
@@ -19,7 +19,7 @@
 
 ## Claim
 
-One narrow controlled study found that strategically delaying or withholding ordinary GenAI access yielded better immediate unassisted performance and confidence accuracy than allowing it continuously [S024]. It matched, but did not beat, a no-access condition.
+One narrow controlled study found an association between strategically delayed or withheld ordinary GenAI access and better immediate unassisted performance and confidence accuracy than continuous access [S024]. The delayed condition matched, but did not beat, a no-access condition. Session-level allocation and unmodelled clustering prevent a clean individual-level causal interpretation.
 
 ## Evidence and reasoning
 
@@ -27,7 +27,7 @@ The delayed group averaged 5.11/8 versus 4.03/8 for always-on access (d=.59), an
 
 ## Boundary conditions
 
-Assignment occurred at workshop level, gender balance differed, zero scorers were excluded, and clustering was not modelled. The task lasted one session, measured near content recall after a distractor, and used a policy trained from a nine-person pilot.
+Assignment occurred across nine workshops, gender balance differed, four outcome-related exclusions included zero scorers, and clustering was not modelled. The reported test was reduced from nine to eight items after an item error was found. The task lasted one session, measured near content recall after a distractor, and used a policy trained from a nine-person pilot.
 
 ## Counterevidence and uncertainty
 
