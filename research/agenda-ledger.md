@@ -55,3 +55,14 @@ Agents may propose agenda changes in a briefing or pull request. Scheduled agent
 - Bias and novelty risk: recent work is more likely to be preprint-only, underpowered, under-replicated or benchmark-driven. Methodological quality and outcome relevance remain separate from freshness.
 - Review horizon and success signal: review monthly; success means `atlas.py freshness` exposes no unlabeled model-dependent source and product briefs distinguish current, recent and historical systems.
 - Human decision: accepted by direct instruction on 2 September 2026.
+
+### 2026-12-14 — Progressive-assistance publication gate signal
+
+- Proposal: block further autonomous admission for queue item 4 until the curator disposes of the draft-stack publication gate, while preserving staged candidates and continuing source reappraisal, access recovery and falsification design.
+- Triggering signals: canonical `main` still treats item 4 as ready, but draft PR #2 already proposes its strongest field, post-error and rigid-withholding sources; draft PR #14 diagnoses fourteen unresolved drafts and proposes an admission pause. A new preregistered post-error study materially changes the evidence map but would allocate another source and claim beyond the unresolved stack.
+- Question and method change: replace generic "Socratic versus answers" language with a component comparison among answer feedback, a fixed hint ladder and adaptive support, all after an error and with a learner-controlled reveal ceiling. Equalize time and practice exposure or decompose them prospectively. Measure delayed novel independent outcomes, strategic and procedural performance, abandonment and accessibility burden.
+- Source lanes: preserve the staged current-system positive, historical/mechanism access-policy reversal, direct null awaiting full text, observational impasse/dropout boundary, and public practitioner perspectives. Do not convert social reach, a slide deck, an abstract or simulated participant data into empirical authority.
+- Opportunity cost: admission and synthesis of the new causal candidates wait for stack consolidation. The gain is a cleaner provenance chain, no duplicate IDs and a human decision about whether the pending gate governs future scheduled runs.
+- Bias and novelty risk: the newest positive study is a preprint with a narrow immediate outcome, a marginal `p=.048`, almost double the practice time and a bundled intervention. The strongest direct null is not yet fully inspectable. Pausing can delay useful evidence, but immediate admission would hide the unresolved comparison and increase publication debt.
+- Review horizon and success signal: revisit after the curator accepts/rejects the gate and disposes of PR #2/#14. Success means the candidates are adjudicated against one canonical evidence chain and Orqestra receives a falsifiable component trial rather than a generic Socratic design rule.
+- Human decision: pending.

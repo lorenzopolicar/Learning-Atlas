@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "last_weekly_scout": "2026-09-01",
+  "last_weekly_scout": "2026-12-14",
   "last_monthly_synthesis": "2026-08-31",
   "last_quarterly_review": "2026-08-31",
   "active_review": "R001",
-  "current_queue_item": 1,
+  "current_queue_item": 4,
   "scheduled_run_observation": {
     "target": 3,
-    "actual_scheduled_runs_observed": 0,
+    "actual_scheduled_runs_observed": 3,
     "supervised_shadow_cycles": 2,
-    "note": "The 2026-08-31 proving cycle and 2026-09-01 controlled-outcomes pass exercised scheduled research controls under supervision. Neither is counted as an actual scheduler execution."
+    "note": "The 2026-08-31 proving cycle and 2026-09-01 controlled-outcomes pass remain supervised shadows. Actual scheduler observations 1 and 2 are preserved in draft PRs 12 and 13; the 2026-12-14 completed weekly cycle is observation 3. The intervening November synthesis did not increment this counter."
   },
   "runs": [
     {
@@ -67,6 +67,14 @@
       "sources_added": ["S023", "S024", "S025"],
       "briefing": "briefings/weekly/2026-09-01-assisted-independent-outcomes.md",
       "note": "Human-directed supervised shadow pass admitted one null/inconclusive one-week contrast, one fragile positive access-timing study and one authentic clinical null; held two abstract-only candidates."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "scheduled-weekly-scout",
+      "question": "queue-item-4-progressive-assistance",
+      "sources_added": [],
+      "briefing": "briefings/weekly/2026-12-14-progressive-assistance-publication-gate.md",
+      "note": "Observation 3 of 3. Reappraised S024/C011, staged bounded positive and reversal candidates, rejected one provenance-conflicted manuscript, and admitted no source under the pending human draft-stack publication gate."
     }
   ]
 }

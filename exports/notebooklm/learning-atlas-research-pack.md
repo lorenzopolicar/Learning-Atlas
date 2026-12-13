@@ -14,7 +14,7 @@ Type: source
 Status: reviewed
 Topics: learning-vs-performance, ai-tutoring, scaffolding, assessment-validity
 Technology dependence: model-dependent
-Technology context: GPT-based tutoring interfaces / exact model snapshot not captured in the inspected note; study=not reported in the inspected note; temporal relevance=historical-system; review due=2026-12-01
+Technology context: GPT-based tutoring interfaces / exact model snapshot not captured in the inspected note; study=not reported in the inspected note; temporal relevance=historical-system; review due=2027-06-07
 Canonical path: `sources/notes/S001-bastani-generative-ai-guardrails.md`
 
 # S001 — Generative AI without guardrails can harm learning outcomes
@@ -58,7 +58,7 @@ Type: source
 Status: reviewed
 Topics: ai-tutoring, learning-vs-performance, scaffolding
 Technology dependence: model-dependent
-Technology context: custom physics AI tutor / exact model snapshot not captured in the inspected note; study=not reported in the inspected note; temporal relevance=unknown; review due=2026-10-15
+Technology context: custom physics AI tutor / GPT-4-0613; study=Fall 2023; intervention during course weeks 9 and 10; temporal relevance=historical-system; review due=2027-05-02
 Canonical path: `sources/notes/S002-kestin-ai-tutoring-rct.md`
 
 # S002 — AI tutoring outperforms in-class active learning
@@ -66,6 +66,14 @@ Canonical path: `sources/notes/S002-kestin-ai-tutoring-rct.md`
 ## Why it matters
 
 It tests a deliberately structured AI tutor in an authentic university course rather than treating an unprompted chatbot as the intervention.
+
+## Identity and provenance
+
+- Version re-inspected: *Scientific Reports* version of record and publisher Supplementary Material 1 on 2 November 2026.
+- Study period: Fall 2023, during weeks 9 and 10 of Harvard Physical Sciences 2.
+- Tutor stack: custom TeachGPT physics tutor using `GPT-4-0613`, instructor-authored step-by-step solutions, question-specific prompts and sequential platform scaffolding.
+- Publication status: Crossmark reported the document current; no correction or retraction was listed.
+- Access boundary: the exact model snapshot is reported in Supplementary Material 1 rather than the main article. The result is historical-system evidence for effect size.
 
 ## Study and findings
 
@@ -176,7 +184,7 @@ Type: source
 Status: reviewed
 Topics: ai-tutoring, teacher-practice, learning-vs-performance, institutional-design
 Technology dependence: model-dependent
-Technology context: Microsoft Copilot / GPT-4; study=not reported in the inspected note; temporal relevance=historical-system; review due=2026-12-01
+Technology context: Microsoft Copilot / GPT-4; study=not reported in the inspected note; temporal relevance=historical-system; review due=2027-06-07
 Canonical path: `sources/notes/S005-world-bank-nigeria-chatbot-rct.md`
 
 # S005 — From Chalkboards to Chatbots
@@ -567,7 +575,7 @@ Type: source
 Status: reviewed
 Topics: learning-vs-performance, ai-tutoring, assessment-validity, human-ai-collaboration
 Technology dependence: model-dependent
-Technology context: OpenAI ChatGPT / GPT-4o; study=Spring 2025; temporal relevance=historical-system; review due=2026-12-01
+Technology context: OpenAI ChatGPT / GPT-4o; study=Spring 2025; temporal relevance=historical-system; review due=2027-06-07
 Canonical path: `sources/notes/S015-contractor-reyes-experimental-evidence.md`
 
 # S015 — Experimental Evidence on the Learning Impact of Generative AI
@@ -1062,7 +1070,7 @@ Type: source
 Status: reviewed
 Topics: scaffolding, learning-vs-performance, metacognition, ai-tutoring
 Technology dependence: model-dependent
-Technology context: Mistral / Mistral 3 14B; study=not reported in the inspected note; temporal relevance=recent-system; review due=2027-03-01
+Technology context: Mistral / Mistral 3 14B 2512; study=not reported in the inspected note; temporal relevance=recent-system; review due=2027-03-01
 Canonical path: `sources/notes/S024-rotter-access-timing.md`
 
 # S024 — Access Timing as Scaffolding
@@ -1098,6 +1106,7 @@ This is a direct component study of when a learner should receive ordinary GenAI
 
 - Condition assignment by workshop session and a significant gender imbalance weaken causal attribution; the paper's pairwise tests do not model workshop clustering.
 - Four participants, including those who answered zero unassisted items correctly, were excluded. If that criterion was not predeclared and is affected by condition, it can bias the primary comparison.
+- The reported unassisted test was reduced from nine to eight items after an item error was discovered. The correction may be justified, but it adds another post-allocation analysis decision to an already fragile comparison.
 - The policy bundles reward components for completion, time, alternating use, productive failure and cognitive load. No ablation shows that adaptive RL—or any single theory—caused the result.
 - The outcome is an eight-item immediate, near test after a short distractor, not delayed retention, transfer or repeated strategy development.
 - The policy was trained from a nine-person pilot; participants can game its access rule; the study is a preprint in one topic and laboratory.
@@ -1130,7 +1139,7 @@ Type: source
 Status: reviewed
 Topics: human-ai-collaboration, assessment-validity, clinical-education, learning-vs-performance
 Technology dependence: model-dependent
-Technology context: OpenAI ChatGPT / GPT-4o; study=not reported in the inspected note; temporal relevance=historical-system; review due=2026-12-01
+Technology context: OpenAI ChatGPT / GPT-4o; study=not reported in the inspected note; temporal relevance=historical-system; review due=2027-06-07
 Canonical path: `sources/notes/S025-saloojee-ai-at-bedside.md`
 
 # S025 — AI at the bedside
@@ -1441,7 +1450,7 @@ The claim does not cover creative, normative or social work whose quality is plu
 
 Use these measures only inside a transparent task-level evidence portfolio. Pair them with domain capability, error severity, verification and escalation behaviour, delayed performance, accessibility, learner burden, and the learner's opportunity to contest an inference.
 
-## C011 — Delayed AI access can outperform always-on access on an immediate independent test
+## C011 — One bundled delayed-access policy was associated with better immediate independent performance than always-on access
 
 Type: claim
 Status: provisional
@@ -1452,7 +1461,7 @@ Canonical path: `claims/C011-delayed-access-can-beat-always-on.md`
 
 ## Claim
 
-One narrow controlled study found that strategically delaying or withholding ordinary GenAI access yielded better immediate unassisted performance and confidence accuracy than allowing it continuously [S024]. It matched, but did not beat, a no-access condition.
+One narrow controlled study found an association between strategically delayed or withheld ordinary GenAI access and better immediate unassisted performance and confidence accuracy than continuous access [S024]. The delayed condition matched, but did not beat, a no-access condition. Session-level allocation and unmodelled clustering prevent a clean individual-level causal interpretation.
 
 ## Evidence and reasoning
 
@@ -1460,7 +1469,7 @@ The delayed group averaged 5.11/8 versus 4.03/8 for always-on access (d=.59), an
 
 ## Boundary conditions
 
-Assignment occurred at workshop level, gender balance differed, zero scorers were excluded, and clustering was not modelled. The task lasted one session, measured near content recall after a distractor, and used a policy trained from a nine-person pilot.
+Assignment occurred across nine workshops, gender balance differed, four outcome-related exclusions included zero scorers, and clustering was not modelled. The reported test was reduced from nine to eight items after an item error was found. The task lasted one session, measured near content recall after a distractor, and used a policy trained from a nine-person pilot.
 
 ## Counterevidence and uncertainty
 

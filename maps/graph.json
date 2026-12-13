@@ -108,7 +108,7 @@
     {
       "id": "C011",
       "type": "claim",
-      "title": "Delayed AI access can outperform always-on access on an immediate independent test",
+      "title": "One bundled delayed-access policy was associated with better immediate independent performance than always-on access",
       "status": "provisional",
       "path": "claims/C011-delayed-access-can-beat-always-on.md"
     },

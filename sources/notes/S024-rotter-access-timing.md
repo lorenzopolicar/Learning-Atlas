@@ -11,11 +11,11 @@
   "status": "reviewed",
   "topics": ["scaffolding", "learning-vs-performance", "metacognition", "ai-tutoring"],
   "added": "2026-09-01",
-  "last_reviewed": "2026-09-01",
+  "last_reviewed": "2026-12-14",
   "technology_dependence": "model-dependent",
   "technology_context": {
     "system": "Mistral",
-    "version": "Mistral 3 14B",
+    "version": "Mistral 3 14B 2512",
     "study_period": "not reported in the inspected note",
     "assessed_as_of": "2026-09-02",
     "temporal_relevance": "recent-system",
@@ -59,6 +59,7 @@ This is a direct component study of when a learner should receive ordinary GenAI
 
 - Condition assignment by workshop session and a significant gender imbalance weaken causal attribution; the paper's pairwise tests do not model workshop clustering.
 - Four participants, including those who answered zero unassisted items correctly, were excluded. If that criterion was not predeclared and is affected by condition, it can bias the primary comparison.
+- The reported unassisted test was reduced from nine to eight items after an item error was discovered. The correction may be justified, but it adds another post-allocation analysis decision to an already fragile comparison.
 - The policy bundles reward components for completion, time, alternating use, productive failure and cognitive load. No ablation shows that adaptive RL—or any single theory—caused the result.
 - The outcome is an eight-item immediate, near test after a short distractor, not delayed retention, transfer or repeated strategy development.
 - The policy was trained from a nine-person pilot; participants can game its access rule; the study is a preprint in one topic and laboratory.
