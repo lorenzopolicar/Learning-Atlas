@@ -58,7 +58,7 @@ class AtlasHarnessTests(unittest.TestCase):
         self.assertIn("Learning Atlas recent research: 2 of", result.stdout)
         self.assertIn("Scheduler proving:", result.stdout)
         self.assertIn("Briefing:", result.stdout)
-        self.assertIn("sources/notes/", result.stdout)
+        self.assertRegex(result.stdout, r"sources/notes/|Added: no new sources")
 
     def test_recent_rejects_non_positive_limit(self) -> None:
         result = self.run_cli("recent", "--limit", "0")

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_weekly_scout": "2026-12-14",
+  "last_weekly_scout": "2026-12-20",
   "last_monthly_synthesis": "2026-08-31",
   "last_quarterly_review": "2026-08-31",
   "active_review": "R001",
-  "current_queue_item": 4,
+  "current_queue_item": 3,
   "scheduled_run_observation": {
     "target": 3,
     "actual_scheduled_runs_observed": 3,
@@ -75,6 +75,14 @@
       "sources_added": [],
       "briefing": "briefings/weekly/2026-12-14-progressive-assistance-publication-gate.md",
       "note": "Observation 3 of 3. Reappraised S024/C011, staged bounded positive and reversal candidates, rejected one provenance-conflicted manuscript, and admitted no source under the pending human draft-stack publication gate."
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "scheduled-weekly-scout",
+      "question": "Q002",
+      "sources_added": [],
+      "briefing": "briefings/weekly/2026-12-20-capability-evidence-decision-utility.md",
+      "note": "Inspected randomized threshold, deployment-validity, calibration, feature-ablation, consent and dashboard-reactivity evidence. Admitted no source and made no core claim change under the pending human publication gate; narrowed the next test to incremental decision value over a purpose-minimal baseline."
     }
   ]
 }
