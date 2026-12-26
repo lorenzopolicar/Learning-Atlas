@@ -78,3 +78,12 @@ Agents may propose agenda changes in a briefing or pull request. Scheduled agent
 - Bias and novelty risk: predictive replication across historical datasets does not establish learning or current product value; one large production experiment has no demographic analysis and a selected retention estimand; qualitative and vignette evidence is context-bound. Conversely, requiring direct downstream evidence can underweight useful mechanism and governance work, so the candidates remain staged rather than rejected.
 - Review horizon and success signal: revisit after PR #13 and the publication gate have human dispositions. Success means a preregistered, information-matched comparison demonstrates incremental decision or learning value with acceptable burden and privacy cost, or retires the richer contract.
 - Human decision: pending.
+
+### 2026-12-27 — Preserve access in optional AI withdrawal tests
+
+- Proposal: bring an access-equated support-withdrawal comparison to [E001] co-design after human disposition of draft PR #3 and the publication gate. Keep [C010] and the existing outcome hierarchy.
+- Triggering signals: short answer-ready AI experiments found immediate performance penalties with mixed skipping results. A same-session reading accommodation changed observed scores without a learning intervention. Classroom case selection also excluded learners who struggled with or declined AI.
+- Method change: decide what the task measures, keep the accommodations that make that task usable, and compare later novel performance after randomly assigned practice policies. Estimate current support benefit separately. A claim of decline requires comparable scores before exposure and repeated follow-up. Record access failures and who declines or drops out.
+- Opportunity cost and bias risk: the next pass prioritizes a valid, co-designed comparison over another self-report instrument. Excluding participants with inaccessible task forms can make the results look cleaner while narrowing the population they describe.
+- Review horizon and success signal: revisit when E001 co-design is authorized. Proceed to preregistration only if learners and domain experts can verify that task forms measure the same target and preserve usable access.
+- Human decision: pending.

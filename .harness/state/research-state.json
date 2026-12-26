@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_weekly_scout": "2026-12-20",
+  "last_weekly_scout": "2026-12-27",
   "last_monthly_synthesis": "2026-08-31",
   "last_quarterly_review": "2026-08-31",
   "active_review": "R001",
-  "current_queue_item": 3,
+  "current_queue_item": 5,
   "scheduled_run_observation": {
     "target": 3,
     "actual_scheduled_runs_observed": 3,
@@ -83,6 +83,14 @@
       "sources_added": [],
       "briefing": "briefings/weekly/2026-12-20-capability-evidence-decision-utility.md",
       "note": "Inspected randomized threshold, deployment-validity, calibration, feature-ablation, consent and dashboard-reactivity evidence. Admitted no source and made no core claim change under the pending human publication gate; narrowed the next test to incremental decision value over a purpose-minimal baseline."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "scheduled-weekly-scout",
+      "question": "Q001",
+      "sources_added": [],
+      "briefing": "briefings/weekly/2026-12-27-access-preserving-ai-withdrawal.md",
+      "note": "Queue item 5. Distinguished immediate withdrawal, access and delayed learning outcomes. Held six inspected candidates, reconciled S057 with draft PR 7, and proposed a pre-exposure baseline and access-equated delayed test for E001. No admission while the human publication decision is pending."
     }
   ]
 }
