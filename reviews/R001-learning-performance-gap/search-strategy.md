@@ -116,6 +116,14 @@ Question: which progressive-hint, post-error retry and attempt-before-answer pol
 
 No new source was admitted. Draft PR #14 proposes a human publication gate because `main` remains on the September baseline while fourteen drafts carry competing evidence, IDs and state. The gate is not canonical policy, but adding another autonomous source would worsen the diagnosed provenance and review debt. This run therefore deepens the existing S024/C011 appraisal, stages candidates locally, records one rejection and preserves the direct null as awaiting full text. The decisive experiment remains a preregistered, time-equated comparison of answer feedback, a fixed hint ladder and adaptive Socratic support with an escalation ceiling, delayed novel independent outcomes, dropout and accessibility burden.
 
+## 2026-12-27 targeted accessible-withdrawal update
+
+See the [weekly briefing](../../briefings/weekly/2026-12-27-access-preserving-ai-withdrawal.md) for exact discovery queries, citation chains, source locators, provider fallbacks and the access-equated trial proposal. This pass screened immediate withdrawal, delayed L2 transfer and access-mode mechanisms. It was a bounded update under the pending human publication decision.
+
+- R001-0110 traces the published Liu et al. COLM paper to the existing draft S057 in PR #7. Compare solved and skipped test items separately. The pretested arithmetic replication has a lower immediate solve rate and an inconclusive aggregate skip contrast.
+- R001-0111 and R001-0112 preserve the novel Wu et al. and Huang writing comparisons as candidates. Both measure later AI-free near transfer. Their interventions, assignment and access arrangements differ. Empty source IDs in their extraction rows indicate pending intake.
+- The Košak Babuder read-aloud comparison is a non-GenAI mechanism record. Rappa et al. and Le Cunff et al. inform access and participation design outside the comparative review. None of these estimates the effect of withdrawal on delayed capability.
+
 ## Required search log
 
 For every database: platform, full query, filters, date searched, result count, export filename, and deduplication count. Store citation metadata in Zotero and screening decisions in `screening.csv`.
