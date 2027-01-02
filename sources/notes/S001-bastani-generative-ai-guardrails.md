@@ -16,10 +16,10 @@
     "system": "GPT-based tutoring interfaces",
     "version": "exact model snapshot not captured in the inspected note",
     "study_period": "not reported in the inspected note",
-    "assessed_as_of": "2026-09-02",
+    "assessed_as_of": "2026-12-07",
     "temporal_relevance": "historical-system",
-    "review_due": "2026-12-01",
-    "recency_note": "Strong guardrail and assessment-design evidence, but refresh with newer systems before extrapolating effect magnitude to a current product."
+    "review_due": "2027-06-07",
+    "recency_note": "Freshness re-assessed in the November synthesis. The guardrail and assessment design remain mechanism-relevant, but the exact model and study period are still unreported in this note; do not extrapolate effect magnitude to a current product without a newer replication."
   },
   "access": "open"
 }

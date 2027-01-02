@@ -16,10 +16,10 @@
     "system": "Microsoft Copilot",
     "version": "GPT-4",
     "study_period": "not reported in the inspected note",
-    "assessed_as_of": "2026-09-02",
+    "assessed_as_of": "2026-12-07",
     "temporal_relevance": "historical-system",
-    "review_due": "2026-12-01",
-    "recency_note": "The teacher-supported programme is useful implementation evidence; the model-specific contribution and magnitude need current-system replication."
+    "review_due": "2027-06-07",
+    "recency_note": "Freshness re-assessed in the November synthesis. The teacher-supported GPT-4 programme remains useful implementation evidence; the model-specific contribution and magnitude require current-system replication."
   },
   "access": "open"
 }
